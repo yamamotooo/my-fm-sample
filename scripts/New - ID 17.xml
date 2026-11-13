@@ -1,5 +1,5 @@
 <Script>
-	<ScriptReference id="17" name="新しいスクリプト"></ScriptReference>
+	<ScriptReference id="17" name="New"></ScriptReference>
 	<ObjectList membercount="5">
 		<Step hash="2974425E4FCB8DB67A6482A29BC8C49B" id="89" name="# (comment)" enable="True">
 			<Options>4</Options>
