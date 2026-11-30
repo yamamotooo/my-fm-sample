@@ -1,0 +1,20 @@
+<Script>
+	<ScriptReference id="18" name="新規スクリプト"></ScriptReference>
+	<ObjectList membercount="2">
+		<Step hash="7D2CF4ADC54EFF96FAC649BA6252C1DE" id="89" name="# (comment)" enable="True">
+			<Options>4</Options>
+			<ParameterValues membercount="1">
+				<Parameter type="Comment">
+					<Comment value="hoge"></Comment>
+				</Parameter>
+			</ParameterValues>
+		</Step>
+		<Step hash="FBD00B0DEA665762492FE91D0EFB9310" id="89" name="# (comment)" enable="True">
+			<ParameterValues membercount="1">
+				<Parameter type="Comment">
+					<Comment></Comment>
+				</Parameter>
+			</ParameterValues>
+		</Step>
+	</ObjectList>
+</Script>
