@@ -1,3 +1,0 @@
-Go to Object [ Get ( ScriptParameter ) ]
-Select All
-
